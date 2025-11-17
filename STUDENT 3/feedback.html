@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page metadata and linking CSS stylesheets -->
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>EIF</title>
+  <link rel="stylesheet" href="css/style.css" >
+  <link rel="stylesheet" href="css/feedback.css" >
+</head>
+<body class="feedback-body">
+
+  <!-- Page Header with Logo and Navigation Bar -->
+  <header>
+    <div class="wrapper">
+      <div class="logo">
+        <!-- Site Logo and Title -->
+        <img src="https://i.ibb.co/d0GB2mGN/EIF.png" alt="EIF Logo">
+        <h1>Earth In Force</h1>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="navbar">
+          <li><a href="../STUDENT 2/home.html">Home</a></li>
+          <li><a href="../STUDENT 2/table.html">Table</a></li>
+          <li><a href="../STUDENT 4/profile.html">User Profile</a></li>
+          <li><a href="../STUDENT 1/volunteer.html">Volunteer</a></li>
+          <li><a class="active" href="../STUDENT 3/feedback.html">Feedback</a></li>
+          <li><a href="../STUDENT 4/sitemap.html">Sitemap</a></li>
+          <li><a href="../STUDENT 3/team.html">Team</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Feedback Form Section -->
+  <main class="wrapper">
+    <div class="feedback-card">
+      <h1>Send Us Your Feedback 🌿</h1>
+      <p class="subtext">We value your thoughts! Share your input below.</p>
+
+      <!-- Feedback Form Begins -->
+      <form action="#" method="post" autocomplete="off" aria-labelledby="formTitle">
+
+        <!-- Personal Info Section -->
+        <fieldset>
+          <legend id="formTitle">Personal Information</legend>
+
+          <!-- Name Input -->
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" required autocomplete="off"
+                aria-label="Full Name" title="Please enter your full name.">
+
+          <!-- Email Input -->
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required autocomplete="off"
+                aria-label="Email Address" title="Please enter a valid email address.">
+
+          <!-- Phone Input with 10-digit pattern -->
+          <label for="phone">Telephone Number:</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" 
+                title="Please enter a 10-digit phone number">
+
+          <!-- Address Input -->
+          <label for="address">Address:</label>
+          <textarea id="address" name="address" rows="2"
+                    aria-label="Postal Address" placeholder="Street, City, Country"></textarea>
+
+          <!-- Country Input with Datalist Options -->
+          <label for="region">Country:</label>
+          <input list="regionList" id="region" name="region" aria-label="Country or Region">
+          <datalist id="regionList">
+            <option value="USA">
+            <option value="UK">
+            <option value="Qatar">
+            <option value="India">
+            <option value="Srilanka">
+            <option value="Australia">
+          </datalist>
+        </fieldset>
+
+        <!-- Feedback Info Section -->
+        <fieldset>
+          <legend>Feedback Details</legend>
+
+          <!-- Referral Source Dropdown -->
+          <label for="referral">How did you find our website?</label>
+          <select id="referral" name="referral" required aria-label="Referral source">
+            <option value="">-- Please select an option --</option>
+            <option value="Search Engine">Search Engine</option>
+            <option value="Friend or Family">Friend or Family</option>
+            <option value="Email">Email</option>
+            <option value="Social Media">Social Media</option>
+            <option value="University Website">University Website</option>
+            <option value="Online Advertisement">Online Advertisement</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <!-- Radio Buttons: Usefulness -->
+          <fieldset>
+            <legend>Was this website useful to you?</legend>
+            <label><input type="radio" name="useful" value="yes" aria-label="Website was useful"> Yes</label>
+            <label><input type="radio" name="useful" value="no" aria-label="Website was not useful"> No</label>
+          </fieldset>
+
+          <!-- Checkbox Group: Interested Topics -->
+          <fieldset>
+            <legend>Interested Topics</legend>
+            <label><input type="checkbox" name="topic" value="Causes of Climate Change" aria-label="Causes of Climate Change"> Causes of Climate Change</label><br>
+            <label><input type="checkbox" name="topic" value="Effects of Climate Change" aria-label="Effects of Climate Change"> Effects of Climate Change</label><br>
+            <label><input type="checkbox" name="topic" value="Climate Disasters Local and Global" aria-label="Climate Disasters Local and Global"> Climate Disasters Local and Global</label><br>
+            <label><input type="checkbox" name="topic" value="Solutions to Climate Change" aria-label="Solutions to Climate Change"> Solutions to Climate Change</label><br>
+            <label><input type="checkbox" name="topic" value="Climate Education and Innovation" aria-label="Climate Education and Innovation"> Climate Education and Innovation</label><br>
+            <label><input type="checkbox" name="topic" value="Eco-friendly Tech and Energy" aria-label="Eco-friendly Tech and Energy"> Eco-friendly Tech and Energy</label><br>
+            <label><input type="checkbox" name="topic" value="Biodiversity and Projects" aria-label="Biodiversity and Projects"> Biodiversity and Projects</label>
+          </fieldset>
+        </fieldset>
+
+        <!-- Rating and Suggestions Section -->
+        <fieldset aria-label="Rating Section">
+          <legend>How would you rate us?</legend>
+
+          <!-- Star Rating (1–10 stars) -->
+          <div class="star-rating-wrapper">
+            <div class="star-rating" role="radiogroup" aria-label="Star Rating out of 10">
+              <!-- Stars from 10 to 1 -->
+              <input type="radio" id="star10" name="rating" value="10"><label for="star10">★</label>
+              <input type="radio" id="star9" name="rating" value="9"><label for="star9">★</label>
+              <input type="radio" id="star8" name="rating" value="8"><label for="star8">★</label>
+              <input type="radio" id="star7" name="rating" value="7"><label for="star7">★</label>
+              <input type="radio" id="star6" name="rating" value="6"><label for="star6">★</label>
+              <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+              <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+              <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+              <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+              <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+            </div>
+          </div>
+
+          <!-- Suggestions Textarea -->
+          <label for="suggestions">Suggestions & Questions:</label>
+          <textarea id="suggestions" name="comment" rows="3"
+                    aria-label="Suggestions and Questions" maxlength="300" placeholder="Write your comment..."></textarea>
+          <small>Max 300 characters</small>
+
+          <!-- Date & Time Input -->
+          <label for="schedule">Schedule a Feedback Session:</label>
+          <input type="datetime-local" id="schedule" name="schedule" value="2025-07-01T10:30" aria-label="Schedule a Feedback Session">
+
+          <!-- File Upload -->
+          <label for="file">Attach a file:</label>
+          <input type="file" id="file" name="file" accept=".pdf,.jpg,.png" aria-label="Upload a file">
+        </fieldset>
+
+        <!-- Submit and Reset Buttons -->
+        <div class="button-row">
+          <button type="submit" aria-label="Submit Feedback">Submit</button>
+          <button type="reset" aria-label="Cancel Form">Cancel</button>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer with Group Info and Page Editor Links -->
+  <footer>
+    <div class="wrapper">
+      <p>Website by Group 9, Team-4, UN SDG-13 Climate Action © 2025</p>
+      <p>
+        <a href="../STUDENT 1/pageEditor_ST1.html">Student 1</a> |
+        <a href="../STUDENT 2/pageEditor_ST2.html">Student 2</a> |
+        <a href="../STUDENT 3/pageEditor_ST3.html">Student 3</a> |
+        <a href="../STUDENT 4/pageEditor_ST4.html">Student 4</a>
+      </p>
+      <p>&copy;2025 Earth In Force. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+

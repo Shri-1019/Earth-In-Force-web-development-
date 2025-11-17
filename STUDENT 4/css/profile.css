@@ -1,0 +1,150 @@
+.card {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(41, 46, 56, 0.1);
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-header img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #BBC3D4;
+  margin-bottom: 15px;
+}
+
+/* Progress Bars */
+.progress-bar {
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 5px 0 15px;
+}
+
+.progress-bar span {
+  display: block;
+  height: 14px;
+  background-color: #9CA04C;
+}
+
+/* Climate Interests Icon List */
+.icon-list {
+  display: flex;
+  gap: 25px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.icon-list img {
+  width: 80px;
+  height: 80px;
+  transition: transform 0.3s;
+  border-radius: 10px;
+}
+
+.icon-list img:hover {
+  transform: scale(1.1);
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.form-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-buttons .send {
+  background-color: #292E38;
+  color: #BBC3D4;
+}
+
+.form-buttons .send:hover {
+  background-color: #9CA04C;
+  color: #292E38;
+}
+
+.form-buttons .reset {
+  background-color: #6c757d;
+  color: white;
+}
+
+.form-buttons .reset:hover {
+  background-color: #9CA04C;
+  color: #292E38;
+}
+
+/* Contact Info Table */
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.contact-table td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  vertical-align: top;
+}
+
+.contact-table td:first-child {
+  background-color: #f1f1f1;
+  font-weight: bold;
+  width: 30%;
+}
+
+/* Volunteering Availability Table */
+#availability-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+#availability-table th, #availability-table td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+#availability-table th {
+  background-color: #4f6d7a;
+  color: white;
+}
+.card h3 {
+  margin-bottom: 15px;
+  color: #292E38;
+  font-size: 22px;
+  border-bottom: 2px solid #9CA04C;
+  padding-bottom: 6px;
+}

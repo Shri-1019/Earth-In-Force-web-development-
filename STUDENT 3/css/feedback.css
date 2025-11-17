@@ -1,0 +1,199 @@
+/* Set base styles for the feedback page body */
+body.feedback-body {
+  background-color: #BBC3D4; /* Light grey-blue background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #292E38; /* Dark gray for text */
+  margin: 0;
+  padding: 0;
+}
+
+/* Style for the feedback form container */
+.feedback-card {
+  background-color: white;
+  max-width: 800px;
+  margin: 40px auto; /* Centered on the page */
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(41, 46, 56, 0.15); /* Soft shadow */
+}
+
+/* Main heading inside the feedback form */
+.feedback-card h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #292E38;
+}
+
+/* Subheading below the main heading */
+.subtext {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 30px;
+  color: #44452E;
+}
+
+/* General label styling for form fields */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Style for all input fields, selects, and textareas */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="datetime-local"],
+input[list],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #F6F8FC; /* Light background */
+  color: #292E38;
+}
+
+/* Allow vertical resize for textarea */
+textarea {
+  resize: vertical;
+}
+
+/* Wrapper for the star rating section */
+.star-rating-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+/* Star layout (reversed for correct order) */
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 5px;
+}
+
+/* Hide radio inputs used for star rating */
+.star-rating input {
+  display: none;
+}
+
+/* Star icon styling */
+.star-rating label {
+  font-size: 36px;
+  color: #ccc; /* Default unselected star */
+  cursor: pointer;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+/* When stars are selected or hovered */
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #9CA04C; /* Olive color for selected */
+  text-shadow: 0 0 4px #999;
+}
+
+/* Container for form buttons */
+.button-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Style for both submit and reset buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: background-color 0.3s ease;
+}
+
+/* Submit button color */
+button[type="submit"] {
+  background-color: #292E38;
+  color: white;
+}
+
+/* Submit button on hover */
+button[type="submit"]:hover {
+  background-color: #9CA04C;
+}
+
+/* Reset button color */
+button[type="reset"] {
+  background-color: #292E38;
+  color: white;
+}
+
+/* Reset button on hover */
+button[type="reset"]:hover {
+  background-color: #9CA04C;
+}
+
+/* Show red border for invalid fields */
+input:invalid,
+textarea:invalid,
+select:invalid {
+  border: 2px solid red;
+}
+
+/* Style invalid fields on focus */
+input:invalid:focus,
+textarea:invalid:focus,
+select:invalid:focus {
+  outline: 2px solid #ff4d4d;
+  background-color: #fff5f5;
+}
+
+/* Styling for small help/instruction text */
+small {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Fieldset styling for grouping */
+fieldset {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+/* Legend styling inside fieldsets */
+legend {
+  font-weight: bold;
+  padding: 0 8px;
+  color: #292E38;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 800px) {
+  .feedback-card {
+    padding: 20px;
+  }
+
+  .feedback-card h1 {
+    font-size: 22px;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+
+
+

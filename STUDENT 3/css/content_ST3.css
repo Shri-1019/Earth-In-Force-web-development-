@@ -1,0 +1,206 @@
+/* Base body styling */
+body {
+  background-color: #BBC3D4; /* Light gray-blue background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean, modern font */
+  color: #292E38; /* Dark gray text */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6; /* Improves text readability */
+}
+
+/* Styling for disaster images */
+.disaster {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Soft shadow */
+  display: block;
+  margin: 20px auto; /* Centered image */
+}
+
+/* Zoom effect on image hover */
+.disaster:hover {
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+/* Table styles */
+.climate-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.climate-table th,
+.climate-table td {
+  border: 2px solid #292E38;
+  padding: 8px;
+}
+
+/* Container for main content */
+.contents-para {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Section heading style */
+.contents-para h2 {
+  font-size: 1.75rem;
+  margin-top: 0px;
+  color: #292E38;
+}
+
+/* List styling */
+.contents-para ul {
+  list-style-type: disc;
+  padding-left: 40px;
+}
+
+.contents-para ul li {
+  margin-bottom: 10px;
+}
+
+/* Table inside content */
+.contents-para table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: white;
+}
+
+/* Border for all table elements */
+.contents-para table, th, td {
+  border: 2px solid #292E38;
+}
+
+/* Table header style */
+.contents-para th {
+  background-color: #9CA04C; /* Olive green */
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+/* Table cell style */
+.contents-para td {
+  padding: 12px;
+  color: #292E38;
+  background-color: #fff;
+}
+
+/* Floating "Go to Top" button */
+.go-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #9CA04C;
+  color: white;
+  font-weight: bold;
+  padding: 10px 16px;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 18px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 999;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Go-top button hover effect */
+.go-top:hover {
+  background-color: #292E38;
+  color: white;
+}
+
+/* Navigation section (jump links to parts of the page) */
+.page-sections ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Navigation link styles */
+.page-sections li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  display: block;
+  padding: 20px 61px;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  background: #9CA04C; /* Olive green */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  transform: translateY(0);
+}
+
+/* Hover effect for nav buttons */
+.page-sections li a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  background: #44452E; /* Dark olive */
+}
+
+/* Shiny swipe effect on hover */
+.page-sections a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+            transparent, 
+            rgba(255,255,255,0.2), 
+            transparent);
+  transition: 0.6s;
+}
+
+.page-sections a:hover::before {
+  left: 100%;
+}
+
+/* Responsive styles for smaller screens */
+@media (max-width: 768px) {
+  .disaster-image {
+    width: 90%;
+    height: auto;
+  }
+
+  .page-sections ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contents-para h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Container for each section block */
+.section-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 1150px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Margin below each disaster type block */
+.type-block {
+  margin-bottom: 40px;
+}
+
+
+
+
+

@@ -1,0 +1,63 @@
+.intro {
+    text-align: center;
+    padding: 15px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #44452E;
+}
+
+th {
+    background-color: #9CA04C;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: white;
+}
+tr:nth-child(odd) {
+    background-color: white;
+}
+
+tr:hover {
+    background-color: #9CA04C;
+    transition: 0.3s ease-in-out;
+}
+
+.tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.tooltip:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #292E38;
+    color: #BBC3D4;
+    padding: 6px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    margin-top: 6px;
+    z-index: 10;
+}
+
+.icon {
+    font-size: 18px;
+}
+
+.flag-img {
+    width: 30px;
+    border-radius: 4px;
+}

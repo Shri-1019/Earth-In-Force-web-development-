@@ -1,0 +1,105 @@
+/* Reset and body styles */
+body {
+  background-color: #BBC3D4;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #292E38;
+}
+
+/* Header styling to match your theme gradient */
+header {
+  background: linear-gradient(90deg, #8091A5, #292E38);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+/* Main container */
+main {
+  padding: 30px;
+  text-align: center;
+}
+
+.sitemap-container {
+  background-color: #ffffff;
+  margin: auto;
+  max-width: 900px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  overflow-x: auto;
+}
+
+/* SVG node styling (node boxes in sitemap) */
+.page-node {
+  fill: #9CA04C; /* Replacing #0077b6 */
+  rx: 12;
+  ry: 12;
+  stroke: #44452E; /* Dark olive stroke */
+  stroke-width: 1;
+}
+
+/* SVG text inside nodes */
+svg text {
+  fill: white;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  font-size: 14px;
+}
+
+/* Hover color for nodes */
+svg a:hover rect {
+  fill: #8091A5; /* Soft navy hover */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Connecting lines between boxes */
+svg line {
+  stroke: #9CA04C;
+  stroke-width: 2;
+}
+
+/* Footer styling */
+footer {
+  background-color: #292E38;
+  color: #BBC3D4;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+/* Social icons */
+footer .social-links img {
+  width: 30px;
+  height: 30px;
+  margin: 0 10px;
+  transition: transform 0.3s;
+}
+
+footer .social-links img:hover {
+  transform: scale(1.2);
+}
+
+/* Button in footer */
+footer button {
+  background-color: white;
+  color: #9CA04C;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+footer button:hover {
+  background-color: #BBC3D4;
+}

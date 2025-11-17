@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1" >
+  <title>User Profile – Student 4</title>
+  <link rel="stylesheet" href="css/profile.css" >
+  <link rel="stylesheet" href="css/style.css" >
+
+  <header>
+    <div class="wrapper">
+      <div class="logo">
+        <img src="https://i.ibb.co/d0GB2mGN/EIF.png" alt="EIF Logo">
+        <h1>Earth In Force</h1>
+      </div>
+
+
+      <nav>
+        <ul class="navbar">
+        <li><a href="../STUDENT 2/home.html">Home</a></li>
+        <li><a href="../STUDENT 2/table.html">Table</a></li>
+        <li><a class="active" href="../STUDENT 4/profile.html">Feedback</a></li>
+        <li><a href="../STUDENT 1/volunteer.html">Volunteer</a></li>
+        <li><a href="../STUDENT 3/feedback.html">Feedback</a></li>
+        <li><a href="../STUDENT 4/sitemap.html">Sitemap</a></li>
+        <li><a href="../STUDENT 3/team.html">Team</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <div class="card profile-header">
+      <img src="images/student.jpg" alt="Profile picture of Student 4" />
+      <h2>Student 4</h2>
+      <p><strong>Role:</strong> Web Developer – User Profile, Sitemap, and Content Page</p>
+    </div>
+
+    <div class="card">
+      <h3>About Me</h3>
+      <p>I enjoy creating digital experiences that support real-world causes. My contributions to this Climate Action site include the content page, profile, and interactive features like this volunteering calendar.</p>
+    </div>
+
+    <div class="card">
+      <h3>Skills & Goals</h3>
+      <p>HTML</p>
+      <div class="progress-bar"><span style="width: 60%"></span></div>
+
+      <p>CSS</p>
+      <div class="progress-bar"><span style="width: 45%"></span></div>
+
+      <p>Communication</p>
+      <div class="progress-bar"><span style="width: 70%"></span></div>
+
+      <p>Teamwork</p>
+      <div class="progress-bar"><span style="width: 35%"></span></div>
+
+      <p>Presentation</p>
+      <div class="progress-bar"><span style="width: 55%"></span></div>
+
+      <p><strong>Goal:</strong> To learn JavaScript and make climate-focused websites interactive.</p>
+    </div>
+
+    <div class="card">
+      <h3>Experience</h3>
+      <ul>
+        <li><strong>Climate Action Web Project (2025):</strong> Created content, profile, and sitemap pages using HTML, CSS, and JavaScript.</li>
+        <li><strong>Volunteer – Green Earth NGO (2024):</strong> Participated in tree planting and beach cleanups across local communities.</li>
+        <li><strong>School IT Society (2023–2024):</strong> Led a team in building a school-wide student portal using web technologies.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Volunteering Availability</h3>
+      <p>Available date and time to volunteer. </p>
+      <form onsubmit="addAvailability(event)">
+        <label for="avail-date">Select Date:</label>
+        <input type="date" id="avail-date" required >
+
+        <label for="avail-time">Select Time:</label>
+        <input type="time" id="avail-time" required >
+
+        <button class="send" type="submit">Add Availability</button>
+      </form>
+
+      <table id="availability-table" aria-label="Volunteering Availability Table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Climate Interests</h3>
+      <ul>
+        <li>Tree Planting</li>
+        <li>Beach Cleanups</li>
+        <li>Climate Education Events</li>
+      </ul>
+      <div class="icon-list">
+        <img src="images/planting.jpg" alt="Tree planting icon" >
+        <img src="images/beach.jpg" alt="Beach cleanup icon" >
+        <img src="images/education.jpg" alt="Climate education icon" >
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Contact Me</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required >
+        <input type="email" placeholder="Your Email" required >
+        <input type="tel" placeholder="Phone Number" >
+        <textarea rows="4" placeholder="Your Message..."></textarea>
+        <div class="form-buttons">
+          <button class="send" type="submit">Send</button>
+          <button class="reset" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>My Contact Information</h3>
+      <table class="contact-table">
+        <tr>
+          <td>Email</td>
+          <td>upeshi.20240155@iit.ac.lk.com</td>
+        </tr>
+        <tr>
+          <td>Phone Number</td>
+          <td>+94 76 039 6007</td>
+        </tr>
+        <tr>
+          <td>Home Address</td>
+          <td>1085 Green Lane, Colombo, Sri Lanka</td>
+        </tr>
+        <tr>
+          <td>LinkedIn</td>
+          <td><a href="https://www.linkedin.com/in/student4" target="_blank">linkedin.com/in/student4</a></td>
+        </tr>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>Website by Group 9, Team-4, UN SDG-13 Climate Action © 2025</p>
+      <p>
+        <a href="pageEditor_ST1.html">Student 1</a> |
+        <a href="pageEditor_ST2.html">Student 2</a> |
+        <a href="pageEditor_ST3.html">Student 3</a> |
+        <a href="pageEditor_ST4.html">Student 4</a>
+      </p>
+      <p>&copy;2025 Earth In Force. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function addAvailability(event) {
+      event.preventDefault();
+      const date = document.getElementById("avail-date").value;
+      const time = document.getElementById("avail-time").value;
+      if (date && time) {
+        const table = document.getElementById("availability-table").querySelector("tbody");
+        const row = document.createElement("tr");
+        row.innerHTML = `<td>${date}</td><td>${time}</td>`;
+        table.appendChild(row);
+        document.getElementById("avail-date").value = "";
+        document.getElementById("avail-time").value = "";
+      }
+    }
+  </script>
+</body>
+</html>

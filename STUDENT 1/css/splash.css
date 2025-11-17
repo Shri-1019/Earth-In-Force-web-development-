@@ -1,0 +1,88 @@
+body, html {
+      margin: 0;
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background: url('../images/Backgrd.png') no-repeat center ;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .splash-card {
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 40px 30px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 500px;
+      width: 90%;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    .splash-card img.icon {
+      width: 100px;
+      height: 100px;
+      object-fit:contain;
+      margin-bottom: 5px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin: 10px 0;
+      color: #9CA04C;
+    }
+
+    .mission {
+      font-size: 18px;
+      margin: 15px 0 25px;
+      color: #f0f0f0;
+    }
+
+    .loader {
+      border: 6px solid #ddd;
+      border-top: 6px solid #9CA04C;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      margin: 20px auto;
+      animation: spin 2s linear infinite;
+    }
+
+.team {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.team li {
+  margin: 4px 0;
+}
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    ul li::before {
+      content: "🌿 ";
+      margin-right: 5px;
+    }
+
+     .fade-out {
+      opacity: 0;
+    }
+
+@keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
